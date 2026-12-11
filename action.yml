@@ -1,5 +1,8 @@
-name: Homebrew package catalogue
-description: Generate a searchable static package recipe catalogue for GitHub Pages
+name: Homebrew tap catalogue
+description: Generate a searchable static catalogue for Homebrew formulae and casks.
+branding:
+  icon: package
+  color: yellow
 inputs:
   repository:
     description: Public source repository URL
